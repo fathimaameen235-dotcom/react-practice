@@ -1,0 +1,16 @@
+body {
+  font-family: Arial;
+}
+
+div {
+  text-align: center;
+  margin-top: 50px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: rgb(46, 5, 55);
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
